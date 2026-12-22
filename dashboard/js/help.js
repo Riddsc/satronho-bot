@@ -562,6 +562,8 @@ export function initHelp() {
     <button type="button" class="dock-btn" data-open-help="troya" data-size="66" aria-label="Preguntarle a Troya">${avatarHTML('troya', 66)}</button>
     <button type="button" class="dock-btn main" data-open-help="samy" data-size="66" aria-label="Preguntarle a Samy">${avatarHTML('samy', 66)}</button>`;
   document.body.append(dock);
+  // El globo saluda un momento y se recoge, para no tapar lo que hay detrás.
+  setTimeout(() => dock.querySelector('.dock-bubble')?.remove(), 10000);
 
   $('#help-close').addEventListener('click', closeHelp);
   document.addEventListener('keydown', (ev) => {
