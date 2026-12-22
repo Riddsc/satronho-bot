@@ -1,5 +1,28 @@
 [
   {
+    "version": "0.30.2",
+    "date": "2026-12-22",
+    "title": "Todo se lee mejor, también en el tema claro",
+    "items": [
+      {
+        "type": "arreglo",
+        "text": "Inicio: el saludo de los guías ya no queda apretado en una columna angosta cuando la ventana es mediana."
+      },
+      {
+        "type": "mejora",
+        "text": "Tema claro: los nombres de los guías, los comandos y los botones rojos ahora se leen bien."
+      },
+      {
+        "type": "mejora",
+        "text": "Todos los temas: el botón de YouTube activo, los contadores y los textos pequeños tienen más contraste."
+      },
+      {
+        "type": "mejora",
+        "text": "El globo «¿Te ayudamos?» se recoge a los 10 segundos para no tapar lo que hay detrás."
+      }
+    ]
+  },
+  {
     "version": "0.30.1",
     "date": "2026-11-27",
     "title": "«Reportar un problema» vuelve a funcionar",
